@@ -1,4 +1,4 @@
-# reddit-monitor# Reddit Monitor
+# reddit-monitor
 
 A lightweight personal tool for monitoring Reddit discussions related to enterprise AI, 
 document processing, and data privacy.
